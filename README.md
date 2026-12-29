@@ -1,6 +1,7 @@
 # Paperstack v2
 
 Paperstack is a browser-based PDF page organizer. Combine PDFs, rearrange or rotate pages, and export a new file without uploading the originals.
+Use it in your browser: https://remmo1.github.io/pdf-tool/
 
 ## Get started
 
